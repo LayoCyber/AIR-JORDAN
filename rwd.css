@@ -1,0 +1,403 @@
+@media screen and (max-width:480px) {
+  #hero-section {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  #hero-text {
+    width: 100%;
+    height: auto;
+    order: 1;
+  }
+
+  #hero-section h1 {
+    font-size: 2rem;
+    width: 100%;
+  }
+
+  #hero-text p {
+    width: 100%;
+    font-size: 13px;
+    margin: 10px 0;
+  }
+
+  #hero-img {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    position: relative;
+    order: 2;
+    background: none;
+  }
+
+  #hero-section img {
+    position: relative;
+    top: 0;
+    right: 0;
+    transform: rotate(0deg);
+    width: 90%;
+    max-width: 300px;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .section2 {
+    padding: 20px 0;
+  }
+
+  .section2 h2 {
+    text-align: center;
+    font-size: 64px;
+    font-weight: 600;
+    padding: 20% 10%;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 2px;
+  }
+
+  #card {
+    border: none;
+  }
+
+  .cards img {
+    transform: rotate(-20deg) scale(1.1, 1);
+    width: 100%;
+  }
+
+  .bg-light {
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cards h3 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  .cards p {
+    font-size: 23px;
+    font-weight: 600;
+    color: #0077B6;
+  }
+
+  #btn4 {
+    border-radius: 0;
+  }
+
+
+  /* Section 3 */
+  .section3 {
+    flex-wrap: wrap;
+    padding: 30px 10px;
+  }
+
+  .sec3-text {
+    width: 100%;
+    padding-right: 10px;
+    padding-bottom: 30px;
+  }
+
+  .sec3-img img {
+    /* width: 270px; */
+    width: 100%;
+  }
+
+  /* Section 4 */
+  .section4 {
+    padding: 20px;
+  }
+
+  .sec4a h3 {
+    font-size: 50px;
+  }
+
+  .sec4a h4 {
+    font-size: 18px;
+  }
+
+  .sec4b {
+    flex-wrap: wrap;
+  }
+
+
+  /* Section 5 */
+  .section5 {
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .sec5a {
+    width: 500px;
+  }
+
+  .sec5b ul {
+    width: 100%;
+    text-align: start;
+  }
+
+  .sec5b h3 {
+    font-size: 20.8px;
+    font-weight: 600;
+    padding-left: 30px;
+    padding-bottom: 10px;
+  }
+}
+
+
+
+
+@media (min-width:481px) and (max-width:768px) {
+  #hero-section {
+    flex-direction: row;
+    padding: 40px;
+    align-items: center;
+    min-height: auto;
+  }
+
+  #hero-text {
+    width: 50%;
+    height: auto;
+    text-align: left;
+  }
+
+  #hero-section h1 {
+    font-size: 3.5rem;
+    width: 100%;
+  }
+
+  #hero-text p {
+    width: 90%;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+
+  #hero-img {
+    width: 50%;
+    height: auto;
+    position: relative;
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #hero-section img {
+    position: relative;
+    left: 0;
+    top: 0;
+    transform: rotate(-10deg);
+    width: 100%;
+    max-width: 400px;
+  }
+
+  #btn2,
+  #btn3 {
+    font-size: 14px;
+    padding: 8px 15px;
+    margin: 5px 5px 0 0;
+  }
+
+  /* Section Two */
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .cards h3 {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+
+  /* Section 3 */
+  .section3 {
+    flex-wrap: wrap;
+    padding: 30px 40px;
+  }
+
+  .sec3-text {
+    width: 100%;
+    padding-right: 10px;
+    padding-bottom: 30px;
+  }
+
+  .sec3-text p {
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 25px;
+  }
+
+  .sec3-img img {
+    width: 100%;
+  }
+
+  /* Section 4 */
+  .section4 {
+    padding: 20px;
+  }
+
+  .sec4b {
+    flex-wrap: wrap;
+  }
+
+  #img1 {
+    width: 200px;
+    height: 200px;
+  }
+
+  .sec4b p {
+    font-size: 22px;
+    font-weight: 400;
+  }
+
+  /* Section 5 */
+  .section5 {
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .sec5a {
+    width: 500px;
+  }
+
+  .sec5b {
+    gap: 10px;
+    text-align: start;
+  }
+
+  .sec5b ul {
+    width: 100%;
+    text-align: start;
+  }
+
+  .sec5b h3 {
+    font-size: 20.8px;
+    font-weight: 600;
+    padding-left: 30px;
+    padding-bottom: 10px;
+  }
+}
+
+
+@media (min-width:769px) and (max-width:1279px) {
+  #hero-section {
+    padding: 20px;
+  }
+
+  #hero-section h1 {
+    font-size: 3.5rem;
+    width: 100%;
+  }
+
+  #hero-text p {
+    width: 90%;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+
+  #btn2,
+  #btn3 {
+    font-size: 14px;
+    padding: 8px 15px;
+    margin: 5px 5px 0 0;
+  }
+
+  /* Section Two */
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .cards h3 {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+
+  /* Section 3 */
+  .section3 {
+    padding: 20px 20px;
+  }
+
+  .sec3-text {
+    width: 100%;
+    padding-right: 30px;
+  }
+
+
+  .sec3-text p {
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 25px;
+  }
+
+  .sec3-img img {
+    width: 100%;
+  }
+
+  /* Section 4 */
+  .section4 {
+    padding: 10px;
+  }
+
+  .sec4b h3 {
+    padding: 20px 0 10px 0;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .sec4b p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .sec4b-1 {
+    width: 100%;
+    padding: 0px;
+  }
+
+
+  /* Section 5 */
+  .section5 {
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .sec5a {
+    width: 350px;
+  }
+
+  .sec5b {
+    gap: 10px;
+    text-align: start;
+  }
+
+  .sec5b ul {
+    width: 100%;
+    text-align: start;
+  }
+
+  .sec5b h3 {
+    font-size: 20.8px;
+    font-weight: 600;
+    padding-left: 30px;
+    padding-bottom: 10px;
+  }
+}
